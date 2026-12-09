@@ -1,20 +1,20 @@
 {
-  "name": "rules",
-  "package": "rules",
-  "version": "1.0.0",
-  "title": "مكتبة rules — مكتبة rules للغة APL للغة APL",
-  "description": "مكتبة rules للغة APL. كلمات عربية للغة APL تلف حزمة rules.",
-  "entry": "rules_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rules"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rules"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rules"
+ "name": "rules",
+ "package": "rules",
+ "version": "1.0.0",
+ "title": "مكتبة rules للغة APL",
+ "description": "مكتبة rules للغة APL. كلمات عربية للغة APL تلف حزمة rules.",
+ "entry": "rules_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rules"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rules"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rules"
 }
