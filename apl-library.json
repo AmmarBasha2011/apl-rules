@@ -3,7 +3,7 @@
  "package": "rules",
  "version": "1.0.0",
  "title": "مكتبة rules للغة APL",
- "description": "مكتبة rules للغة APL. كلمات عربية للغة APL تلف حزمة rules.",
+ "description": "قواعد صلاحيات في Django دون قاعدة بيانات بأسماء عربية: الشروط والتكامل.",
  "entry": "rules_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
